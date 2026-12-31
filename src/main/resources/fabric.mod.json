@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "headpats",
+  "version": "${version}",
+  "name": "Headpat a Friend! (Unofficial)",
+  "description": "Give headpats to other players!",
+  "authors": [
+    "enjarai"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Headpat-a-Friend-1.20.1-Fabric-Backport"
+  },
+  "license": "MIT",
+  "icon": "assets/headpats/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.enjarai.headpats.Headpats"
+    ],
+    "client": [
+      "dev.enjarai.headpats.Headpats"
+    ],
+    "cardinal-components-entity": [
+      "dev.enjarai.headpats.Headpats"
+    ],
+    "modmenu": [
+      "dev.enjarai.headpats.config.ModMenuIntegration"
+    ]
+  },
+  "custom": {
+    "cardinal-components": [
+      "headpats:petting"
+    ]
+  },
+  "mixins": [
+    "headpats.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "cardinal-components-entity": ">=5.2.2",
+    "cardinal-components-base": ">=5.2.2"
+  }
+}
